@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- viền khung ảnh -->
+    <path android:fillColor="#000000" android:fillType="evenOdd"
+        android:pathData="M33,32 H75 Q80,32 80,37 V67 Q80,72 75,72 H33 Q28,72 28,67 V37 Q28,32 33,32 Z M34.5,37.5 V66.5 H73.5 V37.5 Z" />
+    <!-- giọt có dấu tick khoét rỗng -->
+    <path android:fillColor="#000000" android:fillType="evenOdd"
+        android:pathData="M54,40 C54,40 44.5,50 44.5,56.5 A9.5,9.5 0 0 0 63.5,56.5 C63.5,50 54,40 54,40 Z M48.7,55.7 L52.8,59.8 L59.6,52.2 L58,50.8 L52.8,56.6 L50.1,54.3 Z" />
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Khung ảnh + giọt thủy vân có dấu tick. Toàn bộ nằm trong vùng an toàn 66dp ở giữa. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- bóng khung -->
+    <path android:fillColor="#33000000"
+        android:pathData="M33,38 H75 Q80,38 80,43 V73 Q80,78 75,78 H33 Q28,78 28,73 V43 Q28,38 33,38 Z" />
+    <!-- khung ảnh trắng -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M33,32 H75 Q80,32 80,37 V67 Q80,72 75,72 H33 Q28,72 28,67 V37 Q28,32 33,32 Z" />
+    <!-- mặt ảnh -->
+    <path android:fillColor="#0F766E"
+        android:pathData="M34,38 H74 Q74,38 74,38 V66 H34 Z" />
+    <!-- đồi trong ảnh -->
+    <path android:fillColor="#5EEAD4" android:fillAlpha="0.55"
+        android:pathData="M34,66 L48,52 L56,60 L64,50 L74,60 V66 Z" />
+    <!-- giọt thủy vân -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,40 C54,40 44.5,50 44.5,56.5 A9.5,9.5 0 0 0 63.5,56.5 C63.5,50 54,40 54,40 Z" />
+    <!-- dấu tick -->
+    <path android:strokeColor="#0F766E" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M49.5,56.5 L52.8,59.8 L58.8,53" />
+</vector>
